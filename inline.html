@@ -1,27 +1,15 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Inline CSS Example</title>
+    <title>Inline JavaScript Example</title>
 </head>
-<body style="font-family: Arial, sans-serif; background-color: whitesmoke; text-align: center; padding: 40px;">
-
-  <h1 style="color: navy; margin-bottom: 10px;">
-    Welcome to ABC College
-  </h1>
-
-  <p style="color: forestgreen; font-size: 18px; margin-bottom: 20px;">
-    This paragraph uses inline CSS.
-  </p>
-
-  <h2 style="background-color: khaki; color: darkslategray; padding: 12px 20px; border-radius: 6px; display: inline-block;">
-    Full Stack Frontend Development
-  </h2>
-
-  <br><br>
-
-  <button style="background-color: royalblue; color: white; padding: 12px 24px; border: none; border-radius: 6px; font-size: 16px; cursor: pointer;">
-    Click Me
-  </button>
-
+<body>
+    <button onclick="alert('Welcome to JavaScript')">
+        Alert Button
+    </button>
+    <h2 id="demo">Welcome to Full Stack Development</h2>
+    <button onclick="document.getElementById('demo').innerHTML='JavaScript is Easy!'">
+        H2 Button
+    </button>
 </body>
 </html>

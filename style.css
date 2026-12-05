@@ -47,14 +47,6 @@ button:hover {
     font-size: 23px;
     font-weight: bold;
 }
-.brand h1 {
-    color: #54a5ff;
-    letter-spacing: 3px;
-}
-.brand p {
-    font-size: 9px;
-    color: #91a8c5;
-}
 /* Navigation menu layout */
 nav {
     display: flex;
@@ -63,26 +55,3 @@ nav {
 nav a {
     color: #aebed3;
     text-decoration: none;
-    font-size: 13px;
-}
-nav a:hover {
-    color: #54a5ff;
-}
-.header-right {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: #39d6a0;
-    font-size: 11px;
-}
-.online-dot {
-    width: 9px;
-    height: 9px;
-    background: #39d6a0;
-    border-radius: 50%;
-}
-#clock {
-    color: white;
-    margin-left: 10px;
-    font-family: monospace;
-}
